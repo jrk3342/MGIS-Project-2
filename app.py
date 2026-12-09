@@ -268,9 +268,6 @@ with limits_tab:
         "the model. It is a decision aid, not a guaranteed popularity forecast."
     )
     st.write(
-        "- Numeric input limits from the training data are listed below."
-    )
-    st.write(
         "- Categorical training inputs include explicit language (yes/no), "
         "one of 12 musical keys, modality (major/minor), time signature, "
         "and track genre."
