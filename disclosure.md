@@ -1,5 +1,5 @@
 # app.py 
-- An agent was used to create the structure visuals of the app and by extension _ pychache _ 
+- An agent was used to create the structure visuals of the app 
 - All of the details information and claims on the app came from me 
 - I overwrode it when it tried to put the ranges of the data used into a single numeric table 
 - It was wrong when it attempted to seprate predictions by genre, which I also overroad 
